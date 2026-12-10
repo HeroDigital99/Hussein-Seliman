@@ -712,7 +712,10 @@
   "FACEBOOK": "فيسبوك",
   "FEBRUARY 2026 — PRESENT": "فبراير 2026 — حتى الآن",
   "Ideas, perspectives": "أفكار ووجهات نظر",
-  "& industry insights.": "ورؤى في القطاع."
+  "& industry insights.": "ورؤى في القطاع.",
+  "Part of the campaigns run for this client.": "جزء من الحملات التي أُطلقت لهذا العميل.",
+  "Part of the designs created for this client.": "جزء من التصاميم التي صُممت لهذا العميل.",
+  "Part of the videos produced for this client.": "جزء من الفيديوهات التي أُنتجت لهذا العميل.",
 };
   const originals = new WeakMap();
   let initialized = false;
