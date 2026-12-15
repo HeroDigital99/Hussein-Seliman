@@ -1,6 +1,6 @@
 # Hussein Seliman - Portfolio
 
-A static, multi-page professional portfolio for Hussein Seliman, Digital Marketing Specialist and Co-Founder at Hero Digital. The site name is **Hussein Seliman - Portfolio**. The implementation uses semantic HTML5, CSS3, vanilla JavaScript, reusable header/footer/project-card components, responsive layouts, accessible navigation, SEO metadata, project case studies, insights, and contact-ready placeholders.
+A static, multi-page professional portfolio for Hussein Seliman, Digital Marketing Specialist at Hero Digital. The site name is **Hussein Seliman - Portfolio**. The implementation uses semantic HTML5, CSS3, vanilla JavaScript, reusable header/footer/project-card components, responsive layouts, accessible navigation, SEO metadata, project case studies, insights, and contact-ready placeholders.
 
 ## Local setup
 
