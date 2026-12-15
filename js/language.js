@@ -1,6 +1,7 @@
 (() => {
   const STORAGE_KEY = "hussein-portfolio-language";
   const dictionary = {
+  "Materials": "المواد",
   "A curated portfolio gallery of Madina Clinics creative designs, covering healthcare awareness, clinic services, and brand communication. Each preview opens at full size.": "معرض مختار لتصميمات Madina Clinics الإبداعية، يغطي التوعية الصحية وخدمات العيادات والتواصل البصري للعلامة التجارية. كل معاينة تُفتح بالحجم الكامل.",
   "This page brings the Madina Clinics designs together in one on-site gallery. Every design previews in full size without leaving the page.": "تجمع هذه الصفحة تصميمات Madina Clinics في معرض واحد داخل الموقع، وكل تصميم يُعرض بالحجم الكامل دون مغادرة الصفحة.",
   "Madina Clinics": "Madina Clinics",
